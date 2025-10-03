@@ -10,4 +10,5 @@ Er zijn 3 code design uitgevoerd. Hier staan wat voorbeelden van code design rev
 
 * [Rowan - Milledoni](https://github.com/scar055/the-client-website/issues/21)
 * [Catlin - Buurtcampus](https://github.com/Caitlin-fdnd/the-client-website/issues/5)
+* [Sebastiaan - Milledoni ](https://github.com/SebBastiaans/the-client-website/issues/12) 
 
