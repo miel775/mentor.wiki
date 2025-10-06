@@ -12,3 +12,7 @@ Er zijn 3 code design uitgevoerd. Hier staan wat voorbeelden van code design rev
 * [Catlin - Buurtcampus](https://github.com/Caitlin-fdnd/the-client-website/issues/5)
 * [Sebastiaan - Milledoni ](https://github.com/SebBastiaans/the-client-website/issues/12) 
 
+### Maandag 6 Oktober
+
+### Refactor HTML
+Vandaag heb ik studenten begeleid met refactoring van code in HTML en CSS. Hierbij hebben we ieders code gekeken hoe we het beste de code conventies kunnen toepassen. Het is leerzaam om te zien hoe iedereen zijn code conventies gebruikt.
