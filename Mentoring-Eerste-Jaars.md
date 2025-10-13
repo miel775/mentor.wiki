@@ -14,5 +14,10 @@ Er zijn 3 code design uitgevoerd. Hier staan wat voorbeelden van code design rev
 
 ### Maandag 6 Oktober
 
-### Refactor HTML
+#### Refactor HTML
 Vandaag heb ik studenten begeleid met refactoring van code in HTML en CSS. Hierbij hebben we ieders code gekeken hoe we het beste de code conventies kunnen toepassen. Het is leerzaam om te zien hoe iedereen zijn code conventies gebruikt.
+
+### Maandag 13 Oktober
+Vandaag praten we over de all-human want alle gebruikers moeten welkom voelen als ze een website gebruiken. We gaan hier door de stof heen dat websites op verschillende apparaten gebruikt kan worden.
+
+Voor de nieuwe sprint heb ik uitgelegd hoe je met een nieuwe repositry nieuwe en oude issues op een projectboard kan plannen. Elke student heeft zijn website die hij/zij vorige sprint heeft gemaakt.
