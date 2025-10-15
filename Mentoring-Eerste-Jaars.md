@@ -21,3 +21,13 @@ Vandaag heb ik studenten begeleid met refactoring van code in HTML en CSS. Hierb
 Vandaag praten we over de all-human want alle gebruikers moeten welkom voelen als ze een website gebruiken. We gaan hier door de stof heen dat websites op verschillende apparaten gebruikt kan worden.
 
 Voor de nieuwe sprint heb ik uitgelegd hoe je met een nieuwe repositry nieuwe en oude issues op een projectboard kan plannen. Elke student heeft zijn website die hij/zij vorige sprint heeft gemaakt.
+
+### Woensdag 15 Oktober
+In deze workshop doen we een metromap op het mentoring namelijk good, ugly and bad. Wat kan er voor de komende twee weken verbeterd worden in het mentorschap?
+
+#### Good
+- Kort en bondige uitleg
+- Meekijken bij het project
+
+#### Bad
+- Niet met andere dingen bezig zijn
