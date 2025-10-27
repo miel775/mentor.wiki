@@ -31,3 +31,6 @@ In deze workshop doen we een metromap op het mentoring namelijk good, ugly and b
 
 #### Bad
 - Niet met andere dingen bezig zijn
+
+### Maandag 27 Oktober
+Vandaag behandelen we de inclusive programma. We zetten brillen op zodat we een ervaring kunnen krijgen hoe minder validen het internet gebruiken. Hoe kan je het beste kleurcontrast toepassen op een website door tegenovergestelde kleuren te gebruiken op de kleurschaal.
