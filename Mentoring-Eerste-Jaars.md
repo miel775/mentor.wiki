@@ -34,3 +34,27 @@ In deze workshop doen we een metromap op het mentoring namelijk good, ugly and b
 
 ### Maandag 27 Oktober
 Vandaag behandelen we de inclusive programma. We zetten brillen op zodat we een ervaring kunnen krijgen hoe minder validen het internet gebruiken. Hoe kan je het beste kleurcontrast toepassen op een website door tegenovergestelde kleuren te gebruiken op de kleurschaal.
+
+
+### Woensdag 29 Oktober
+We hebben feedback gekregen en hier moeten we op de schaal van tekort naar teveel. Eerst ga ik na waar ik denk op de schaal te staan, vervolgens zet ik er neer waar ik wil staan als een (O)
+
+- Je bent één keer per week aanwezig op het afgesproken moment
+Tekort ----------------|O----------- Teveel
+- Je stapt actief op eerstejaars studenten af om ze te helpen
+Tekort -----------|----O------------ Teveel
+- Je luistert, vat samen en vraagt door bij het helpen van studenten
+Tekort ------------|------O-------- Teveel
+- Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+Tekort ------|--O------------------- Teveel
+- Je beantwoordt vragen over HTML, CSS en JS
+Tekort -----------|---O------------- Teveel
+- Je doet code/design reviews op leertaken
+Tekort --------------|O------------- Teveel
+- Je geeft feedback in issues van eerstejaars
+Tekort ------|---------O----------- Teveel
+- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+Tekort -------|----------O--------- Teveel
+
+#### Feedback vanuit de studenten
+De Grid layout heb ik goed uitgelegd en heb dit ook met zelfvertrouwen uitgelegd. Het komt er op neer dat bij het uitleggen ik hier meer geduld moet krijgen en iets meer betrokken moet zijn bij de lessen.
