@@ -58,3 +58,8 @@ Tekort -------|----------O--------- Teveel
 
 #### Feedback vanuit de studenten
 De Grid layout heb ik goed uitgelegd en heb dit ook met zelfvertrouwen uitgelegd. Het komt er op neer dat bij het uitleggen ik hier meer geduld moet krijgen en iets meer betrokken moet zijn bij de lessen.
+
+### Maandag 10 november
+Samen met het groepje van SnappThis hebben we besproken wat we voor feedback hebben ontvangen van de opdrachtgever. Hierbij hebben we samen een sitemap gemaakt. Uiteindelijk heeft iedereen 1 pagina om aan te werken met 1 pagina die een form element bevat.
+
+We hebben samen een Interface Inventory gemaakt wat gebruikt wordt voor de gedeelde [stylesheet](https://www.figma.com/design/3ItIaH9PmfCMv2158f2W0a/2025snappthisDesign?node-id=126-3932&t=jVxletMljZ32rfaf-1).
