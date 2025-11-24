@@ -66,4 +66,14 @@ We hebben samen een Interface Inventory gemaakt wat gebruikt wordt voor de gedee
 
 
 ### Maandag 24 November
-Vandaag onderzoeken we de principes van gestalt, studenten gaan de drie laws onderzoeken en naderhand presenteren aan mede studenten. Hierbij geef ik feedback op de studenten.
+Vandaag onderzoeken we de principes van gestalt, studenten gaan de drie laws onderzoeken en naderhand presenteren aan mede studenten. Hierbij geef ik feedback op de studenten. De drie laws zijn
+
+**Law of Proximity**
+Wanneer elementen bij elkaar zetten dan zijn gebruikers geneigd om dat als een groep te zien.
+
+
+**Law of Similarity**
+Wanneer elementen dezelfde kleur, vorm of foto heeft zijn mensen geneigd dit te koppelen.
+
+**Law of Common Region**
+Wanneer elementen bij elkaar binnen een border zit dan neigen mensen dit in een groep te zetten.
