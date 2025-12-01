@@ -77,3 +77,7 @@ Wanneer elementen dezelfde kleur, vorm of foto heeft zijn mensen geneigd dit te 
 
 **Law of Common Region**
 Wanneer elementen bij elkaar binnen een border zit dan neigen mensen dit in een groep te zetten.
+
+
+### Maandag 1 December
+Vandaag hebben we een springplanning gemaakt, hierbij hebben we een planning gemaakt van wie welke interactie gaat doen. Iedereen maakt een microinteractie met feedback en feedforward. 
