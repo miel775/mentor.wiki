@@ -81,3 +81,17 @@ Wanneer elementen bij elkaar binnen een border zit dan neigen mensen dit in een 
 
 ### Maandag 1 December
 Vandaag hebben we een springplanning gemaakt, hierbij hebben we een planning gemaakt van wie welke interactie gaat doen. Iedereen maakt een microinteractie met feedback en feedforward. 
+
+## Semester 4
+
+### Woensdag 11 Februari
+Vandaag hebben de eerste jaars gewerkt aan het dirigeren van ontwerpen. Ze hebben gewerkt aan een ontwerp voor de squad page die ze ieder zelf hebben gemaakt. Hierbij heb ik ze hulp aangeboden door feedback te geven op het design en hoe ze van schets naar ontwerp gaan.
+
+Feedback voor Chama
+https://github.com/Chewsy/connect-your-tribe-squad-page/issues/2#issuecomment-3895468094
+
+Feedback voor Julian
+https://www.figma.com/design/yMIRXuSFU06f78X3gmsyCc/Squad-Page-DAZZLE?node-id=2001-2&p=f
+
+### Woensdag 18 Februari
+Vandaag hebben de leerlingen gewerkt aan de squadpage waar ze samen in een team werken aan de opdracht. Hierbij leren ze wat meer over Node JS. Ik heb ze zelf wat tips gegeven hoe node JS werkt en hoe je een API kan fetchen.
