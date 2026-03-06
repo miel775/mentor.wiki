@@ -97,4 +97,8 @@ https://www.figma.com/design/yMIRXuSFU06f78X3gmsyCc/Squad-Page-DAZZLE?node-id=20
 Vandaag hebben de leerlingen gewerkt aan de squadpage waar ze samen in een team werken aan de opdracht. Hierbij leren ze wat meer over Node JS. Ik heb ze zelf wat tips gegeven hoe node JS werkt en hoe je een API kan fetchen.
 
 ### Woensdag 4 maart
+
+<img width="1138" height="1516" alt="image" src="https://github.com/user-attachments/assets/e3218736-a260-46e5-9085-ca1526a70b9a" />
+
+
 Vandaag hebben de leerlingen samen de sitemap besproken. Ze zijn begonnen aan een nieuwe opdrachtgever en het is belangrijk dat je een goede basis hebt over de informatiestructuur. Hierbij heb ik geholpen met tips te geven over hoe je het beste zo'n informatie architectuur kan opbouwen door middel van een sitemap.
