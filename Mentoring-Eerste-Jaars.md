@@ -102,3 +102,7 @@ Vandaag hebben de leerlingen gewerkt aan de squadpage waar ze samen in een team 
 
 
 Vandaag hebben de leerlingen samen de sitemap besproken. Ze zijn begonnen aan een nieuwe opdrachtgever en het is belangrijk dat je een goede basis hebt over de informatiestructuur. Hierbij heb ik geholpen met tips te geven over hoe je het beste zo'n informatie architectuur kan opbouwen door middel van een sitemap.
+
+### Woensdag 11 maart
+
+Het is tijd om de sprint review voor te bereiden voor de opdrachtgever van de afgelopen sprint. Hierbij heb ik advies gegeven dat het belangrijk is om een agenda te maken voor de sprint review zodat iedereen de kans krijgt om de website te laten zien. De ReadMe word individueel getypt.
