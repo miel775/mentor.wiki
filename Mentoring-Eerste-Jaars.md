@@ -106,3 +106,8 @@ Vandaag hebben de leerlingen samen de sitemap besproken. Ze zijn begonnen aan ee
 ### Woensdag 11 maart
 
 Het is tijd om de sprint review voor te bereiden voor de opdrachtgever van de afgelopen sprint. Hierbij heb ik advies gegeven dat het belangrijk is om een agenda te maken voor de sprint review zodat iedereen de kans krijgt om de website te laten zien. De ReadMe word individueel getypt.
+
+
+### Woensdag 18 maart
+
+Vandaag hebben we het over User Interface stacks. Hierbij worden er User Interface stacks uitgelegd en moet er een UI flow worden uitgewerkt. Hierbij kan je met liquid met een if state aan de gebruiker laten weten wat de staat van de pagina is. Hierbij heb ik deze bron toegelicht. https://uxdesign.cc/quandoo-ux-analysis-and-an-unsolicited-redesign-40d9fa205a58
